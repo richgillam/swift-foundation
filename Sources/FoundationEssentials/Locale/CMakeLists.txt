@@ -14,6 +14,7 @@
 
 target_sources(FoundationEssentials PRIVATE
     Locale+Components.swift
+    Locale+FallbackLocalizations.swift
     Locale+Language.swift
     Locale.swift
     Locale_Autoupdating.swift
